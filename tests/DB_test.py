@@ -1,3 +1,5 @@
+## DB connection Test
+
 import os
 from dotenv import load_dotenv
 import psycopg
@@ -9,3 +11,5 @@ conn = psycopg.connect(os.getenv("DATABASE_URL"))
 print("PostgreSQL connected successfully!")
 
 conn.close()
+
+
